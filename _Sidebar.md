@@ -1,4 +1,4 @@
-# Tokens
+# [[Tokens]]
 * [[Colour|Colour Token]]
 * [[Fluent Pronoun|Fluent Pronoun Token]]
 * [[Lua Script|Lua Script Token]]

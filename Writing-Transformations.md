@@ -12,7 +12,7 @@ A species is made up of a species file and a collection of bodypart files. All b
 
 For detailed information about the layout of the files, please refer to their respective pages.
 
-You can name the bodypart files anything you want to, but it is recommended to stick with the bodypart names. It makes organization easier.
+The files must be named after their corresponding bodypart. 
 
 Let's have a quick look at an example file.
 

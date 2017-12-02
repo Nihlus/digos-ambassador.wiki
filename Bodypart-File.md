@@ -18,7 +18,7 @@ uniform_description: null
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
-| `part` | [[Bodypart]] | yes | Holds the name of the bodypart that this file describes |
+| `part` | [[Bodypart\|Bodypart File]] | yes | Holds the name of the bodypart that this file describes |
 | `species` | [[Species\|Species File]] | yes | Holds the name of the species the part belongs to. |
 | `default_base_colour` | [[Colour]] | yes | Holds the default base colour of the bodypart. |
 | `default_pattern` | [[Pattern]] | no | Holds the name of the default pattern that's on the part. |

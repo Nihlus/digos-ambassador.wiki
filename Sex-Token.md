@@ -1,4 +1,4 @@
-The fluent pronoun token gets replaced by the biological sex of the character.
+The sex token gets replaced by the biological sex of the character.
 
 **Tags**
 * `sex`

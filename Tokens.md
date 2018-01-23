@@ -8,6 +8,7 @@ Tokens are used in description and message strings to insert contextually releva
 * [[Pattern|Pattern Token]]
 * [[Pronoun|Pronoun Token]]
 * [[Sex|Sex Token]]
+* [[Side|Side Token]]
 * [[Species|Species Token]]
 * [[Target|Target Token]]
 

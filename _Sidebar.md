@@ -7,6 +7,7 @@
 * [[Pronoun|Pronoun Token]]
 * [[Sex|Sex Token]]
 * [[Species|Species Token]]
+* [[Side|Side Token]]
 * [[Target|Target Token]]
 
 # Guides

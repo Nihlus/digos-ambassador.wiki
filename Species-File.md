@@ -7,6 +7,7 @@ Optional fields can be omitted from the file.
 parent: null
 name: template
 description: "A featureless blank slate."
+author: Amby
 ```
 
 | Name | Type | Required | Description |
@@ -14,3 +15,4 @@ description: "A featureless blank slate."
 | `parent` | [[Species\|Species File]] | no | Holds the name of the parent species. |
 | `name` | string | yes | The name of the species. Must be unique among the available species. |
 | `description` | string | yes | Holds a short description of the species, which will be shown to the user when listing available species. |
+| `author` | string | yes | The name of the person who wrote this species. |
